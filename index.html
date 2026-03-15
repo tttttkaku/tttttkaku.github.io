@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | tttttkaku</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f8f9fa;
+            --text-color: #333;
+        }
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+        }
+        h1 { color: var(--primary-color); margin-bottom: 0.5rem; }
+        p { margin-bottom: 1.5rem; }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 2rem;
+        }
+        .skill-tag {
+            background: #eef2f7;
+            color: var(--primary-color);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .links a {
+            text-decoration: none;
+            color: var(--accent-color);
+            font-weight: bold;
+            transition: opacity 0.2s;
+        }
+        .links a:hover { opacity: 0.7; }
+        hr { border: 0; border-top: 1px solid #eee; margin: 2rem 0; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>👋 Hi, I'm Noriyuki T.</h1>
+    <p>エンジニアリングと技術ブログの執筆を楽しんでいます。Salesforce エコシステムやモダンな開発環境の構築が得意です。</p>
+    
+    <div class="skills">
+        <span class="skill-tag">Salesforce</span>
+        <span class="skill-tag">Git / GitHub</span>
+        <span class="skill-tag">VS Code</span>
+        <span class="skill-tag">HTML / CSS</span>
+    </div>
+
+    <hr>
+
+    <div class="links">
+        <a href="https://github.com/tttttthkaku" target="_blank">GitHub</a>
+        <a href="https://zenn.dev" target="_blank">Zenn</a>
+        <a href="#" target="_blank">Blog</a>
+    </div>
+</div>
+
+</body>
+</html>
